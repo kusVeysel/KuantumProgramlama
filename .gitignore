@@ -1,0 +1,29 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- Ortam / gizli dosyalar (ör. IBM Quantum API token) ----------
+.env
+qiskitrc
+
+# ---------- İşletim sistemi ----------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ---------- Editör ----------
+.vscode/
+.idea/
+*.swp
+*~
